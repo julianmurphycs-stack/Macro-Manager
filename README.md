@@ -1,12 +1,34 @@
-Description: This is a desktop macro automation tool that allows users to create, edit, save, and run macros through a simple GUI. Macros can be run a specified number of times or looped infinitely. They are capable of automating keyboard inputs, mouse clicks, mouse dragging, and timed waiting periods.
+# Macro Manager
 
-How to use:
+A Java desktop application that allows users to create, edit, save, and execute macros through a graphical user interface.
 
-Navigate to the directory that contains your MacroApp.java: 
-cd (path to MacroApp)
+## Features
 
-Compile the program: 
+- Automate keyboard inputs and mouse clicks
+- Record mouse coordinates and automate dragging
+- Configure delays between actions
+- Repeat macros a specified number of times or indefinitely
+- Save and load macros using CSV files
+- Edit individual macro actions
+
+## Technologies Used
+
+- Java
+- Java Swing
+- Java AWT Robot
+
+## Installation and Usage
+
+Navigate to the directory containing `MacroApp.java`.
+
+Compile the program using:
+
+```bash
 javac MacroApp.java
+```
 
-Run the program: 
+Run the program using:
+
+```bash
 java MacroApp
+```
